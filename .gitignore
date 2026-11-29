@@ -5,3 +5,18 @@
 *.safetensors
 node_modules/
 .DS_Store
+
+# Local runtime data
+/data/
+/models/
+/backups/
+/training/datasets/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+__pycache__/
+.venv/
+*.log
