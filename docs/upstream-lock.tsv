@@ -1,2 +1,3 @@
 component	upstream	commit	tree
 fx	https://github.com/vercel-labs/fx.git	8039979da72e868be38544c5d5b60736342dd4bb	fcaba9d90d27add6efcac5cfdfdab33df0eac739
+unkernel	https://github.com/pithings/unkernel.git	b9db51200e83e0d045ade63ec8f1a6aebdf36189	8a7511f60a4bcf5b09633b67bf0b24d27986c8fe
