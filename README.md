@@ -28,10 +28,12 @@ Canonical local development: `/Volumes/CORSAIR/projects/europcar-local-ai`.
 ## Personal workspace preview
 
 - [Personal Vercel demo](https://local-ai-workspace.vercel.app) — Hobby, Vercel SSO enabled; access may require sign-in. Personal non-commercial evaluation only.
-- [Independent terminal-style frontend](apps/personal-preview/index.html) — source snapshot dda4ffc894d8d182ddcb9bab2bb9cecf8da05602. The Vercel deployment is a static manual snapshot, not an automatically linked Git deployment.
-- Interactive deterministic sample tasks and restricted in-memory virtual shell only. No Linux, model inference, corporate systems, database synchronization or real data are connected to the hosted preview.
+- [Independent terminal-style frontend](apps/personal-preview/index.html) — source snapshot b411193ad77e78d9295b9557c1f4f646c536786e. The Vercel deployment is a static manual snapshot, not an automatically linked Git deployment.
+- Hosted mode: interactive deterministic sample tasks and restricted in-memory virtual shell only. Local-only source adapter: see FX integration milestone below. No Linux, model inference, corporate systems, database synchronization or real data are connected to the hosted preview.
 - No paid service or subscription was activated for the preview. Quotas and plan terms still apply. The actual station deployment remains a separate future self-hosted project subject to approval.
 
 ## Local fx integration milestone
 
 See [FX integration](docs/FX-INTEGRATION.md) for the local WASM staging and loopback-only Ollama adapter, limitations and validation gates. The hosted preview remains a personal static demo.
+
+Deployment verification: Vercel returned READY for `dpl_6CbPXkm3p4fAQjn2vZ5XAhW226Gz`, serving `index.html`, `policy.mjs`, and `runtime.mjs`. Project SSO remained enabled. Source snapshot: `b411193ad77e78d9295b9557c1f4f646c536786e`. Browser E2E and real WASM/model execution are not verified.
