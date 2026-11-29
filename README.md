@@ -1,9 +1,26 @@
-# Europcar Local AI — independent prototype
+# Europcar Local AI OS
 
-Private research workspace. Not an official Europcar product. No customer data, credentials, or live corporate systems are included or authorized.
+**Independent AI platform proposal for rental operations**  
+**Initiator & project lead:** Konstantinos Foskolakis  
+**Repository owner:** [kostasuser01gr](https://github.com/kostasuser01gr)  
+**Status:** development prototype — not an official Europcar product or approved production system.
 
-This repository imports the complete tracked source trees of fx and unkernel at the revisions recorded in `docs/upstream-lock.tsv`. Their original licenses and notices remain in their respective directories. These are separate upstream projects, not the original lo0 frontend. No claim is made that this repository is a running reproduction of lo0.
+## Executive overview
+A lightweight, local-first conversational AI workspace for rental stations, targeting 8 GB workstations. Proposed capabilities include local reasoning/instruction models, secure per-device databases and authorized synchronization, operations knowledge, document assistance, multilingual support, and agent tools. No mandatory external subscription or token billing is planned. The intended production infrastructure is an approved self-hosted Coolify multi-server installation using existing hardware where feasible.
 
-Model candidate: https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF (Apache-2.0). Model weights are not embedded in Git; pin an exact model revision and digest before integration. No paid model API is configured.
+## Review
+- [Executive proposal and ownership statement](docs/EXECUTIVE-PROPOSAL.md)
+- [Interactive static design concept](apps/presentation/index.html) — download/open locally or serve on loopback; no AI inference is connected.
+- [Local Core v0.1](apps/local-core/README.md) — implemented storage/sync prototype, development-only.
+- [Pinned upstream revisions](docs/upstream-lock.tsv)
 
-Next gates: license and dependency review; independent browser frontend; local inference; sandbox integration with explicitly approved tools; offline and isolation tests; synthetic-data station pilot; company approval before real data or deployment.
+## Run the design locally
+From the repository root: `python3 -m http.server 8080 --bind 127.0.0.1 --directory apps/presentation` then open http://127.0.0.1:8080. No dependencies or network APIs are required for the demo. Vercel-ready static directory, but no corporate deployment is authorized; the Hobby plan is personal/non-commercial only.
+
+## Ownership and attribution
+The repository is under the personal account of the project lead. Original project design and independent implementation are attributed to Konstantinos Foskolakis, subject to applicable law and agreements. No transfer or public license of original contributions is granted by this README. Third-party sources remain under their own licenses and authorship. Imported fx and unkernel source trees retain their original notices; the original lo0 frontend is not included or claimed. Model candidate: Qwen3.5 GGUF, not committed. All third-party terms must be reviewed before distribution. Europcar marks remain with their respective owners; this is an independent proposal, not an endorsement.
+
+## Status and controls
+Local Core v0.1 implements development-only SQLite events, IndexedDB and a loopback sync API; see its README for limitations. Actual local inference, physical multi-device sync, corporate identity, encryption, RBAC, performance benchmarking and integrations are pending. Do not enter real customer or employee data. No paid services, deployment or live corporate access are authorized by this repository. Hardware/electricity/maintenance are not free. Production requires company IT, security, privacy and licensing approval.
+
+Canonical local development: `/Volumes/CORSAIR/projects/europcar-local-ai`.
