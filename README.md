@@ -24,3 +24,10 @@ The repository is under the personal account of the project lead. Original proje
 Local Core v0.1 implements development-only SQLite events, IndexedDB and a loopback sync API; see its README for limitations. Actual local inference, physical multi-device sync, corporate identity, encryption, RBAC, performance benchmarking and integrations are pending. Do not enter real customer or employee data. No paid services, deployment or live corporate access are authorized by this repository. Hardware/electricity/maintenance are not free. Production requires company IT, security, privacy and licensing approval.
 
 Canonical local development: `/Volumes/CORSAIR/projects/europcar-local-ai`.
+
+## Personal workspace preview
+
+- [Personal Vercel demo](https://local-ai-workspace.vercel.app) — Hobby, Vercel SSO enabled; access may require sign-in. Personal non-commercial evaluation only.
+- [Independent terminal-style frontend](apps/personal-preview/index.html) — source snapshot dda4ffc894d8d182ddcb9bab2bb9cecf8da05602. The Vercel deployment is a static manual snapshot, not an automatically linked Git deployment.
+- Interactive deterministic sample tasks and restricted in-memory virtual shell only. No Linux, model inference, corporate systems, database synchronization or real data are connected to the hosted preview.
+- No paid service or subscription was activated for the preview. Quotas and plan terms still apply. The actual station deployment remains a separate future self-hosted project subject to approval.
